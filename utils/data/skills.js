@@ -5,18 +5,14 @@ export const skillsData = [
   { name: 'C', proficiency: 75 },
   { name: 'C++', proficiency: 75 },
   { name: 'React', proficiency: 85 },
-  { name: 'Node JS', proficiency: 80 },
   { name: 'MongoDB', proficiency: 80 },
   { name: 'MySQL', proficiency: 80 },
-  { name: 'Express', proficiency: 85 },
   { name: 'Next JS', proficiency: 85 },
   { name: 'Tailwind', proficiency: 90 },
   { name: 'Bootstrap', proficiency: 85 },
   { name: 'HTML', proficiency: 95 },
   { name: 'CSS', proficiency: 90 },
   { name: 'Git', proficiency: 85 },
-  { name: 'GitHub', proficiency: 85 },
-  { name: 'SQL', proficiency: 80 }
 ]
 
 // Choose your skills from below. Make sure it's in the same format and spelled correctly.
